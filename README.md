@@ -13,7 +13,7 @@
 I'm a first-year Biotechnology student working at the intersection of
 computation and molecular biology. I'm currently solving problems on
 [Rosalind](http://rosalind.info) to build fluency in programming
-alongside coursework. I'm interested in computational genomics
+alongside coursework. I'm interested in computational biology
 and AI-driven drug discovery, understanding disease and therapeutics,
 as well as research.
 
