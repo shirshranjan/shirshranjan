@@ -31,11 +31,10 @@ biopython    after python fundamentals
 
 ### `stack`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,r,git&theme=dark" />
-
-</div>
+```
+languages    python, c, c++, r, biopython
+tools        git
+```
 
 <br/>
 
