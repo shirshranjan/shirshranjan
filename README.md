@@ -33,7 +33,7 @@ biopython    after python fundamentals
 ### `stack`
 
 ```
-languages    python
+languages    python (numpy, pandas, matplotlib), biopython
 tools        git
 ```
 
