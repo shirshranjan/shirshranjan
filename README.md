@@ -46,6 +46,5 @@ tools        git
 <a href="https://www.linkedin.com/in/shirshranjan/"><code>linkedin</code></a>
 &nbsp;·&nbsp;
 <a href="mailto:ranjanshirsh2004@gmail.com"><code>email</code></a>
-&nbsp;·&nbsp;
 
 </div>
