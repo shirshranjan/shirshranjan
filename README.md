@@ -47,6 +47,5 @@ tools        git
 &nbsp;·&nbsp;
 <a href="mailto:ranjanshirsh2004@gmail.com"><code>email</code></a>
 &nbsp;·&nbsp;
-<a href="https://yug-antar.blogspot.com/"><code>blog</code></a>
 
 </div>
